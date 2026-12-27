@@ -3,7 +3,7 @@
     "visit": 1,
     "handoffs": [
       {
-        "event": "b741094da332458ab19b3cc90696ca43",
+        "event": "7cd87750327d440a8889fce47b383c3a",
         "reason": "No valid menu choice after a retry.",
         "priority": "normal"
       }
@@ -13,7 +13,7 @@
     "visit": 3,
     "handoffs": [
       {
-        "event": "7b6a1b5f49834ab7ac8ccc8fdfef62ad",
+        "event": "263b19d8093a435bbe0711dba51296f2",
         "reason": "The call ended before a clear decision.",
         "priority": "normal"
       }
@@ -23,7 +23,7 @@
     "visit": 4,
     "handoffs": [
       {
-        "event": "297efb87a8d746d69aaf35a4cf83ba85",
+        "event": "27041890a45a4320afd825c7716fd643",
         "reason": "The call ended before a clear decision.",
         "priority": "normal"
       }
@@ -33,7 +33,7 @@
     "visit": 6,
     "handoffs": [
       {
-        "event": "234aa36aa4ad4632b0ae8ce499f036bd",
+        "event": "913900ae5ba94b95aa99bb1a10429d33",
         "reason": "The customer reported a possible appliance hazard.",
         "priority": "urgent"
       }
@@ -43,7 +43,7 @@
     "visit": 7,
     "handoffs": [
       {
-        "event": "a3092f0ab1b04b1f8a450c8ad4976f80",
+        "event": "c34d18c8251e4e83aca8fab82ee27763",
         "reason": "The FAQ has no supported answer to the customer’s question.",
         "priority": "normal"
       }
@@ -53,7 +53,7 @@
     "visit": 8,
     "handoffs": [
       {
-        "event": "0c622b37df164e22971ce87e6e0493bc",
+        "event": "b4adae6cfb3443dca2b54ac0bb21e7f5",
         "reason": "The customer withdrew permission for calls.",
         "priority": "normal"
       }

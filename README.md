@@ -68,6 +68,7 @@ Each slot represents one technician, one service day and one fixed, non-overlapp
 - [SQL schema](data/schema.sql), [schedule query](docs/schedule.sql), [MongoDB handoff query](docs/handoffs.js)
 - [Eight-case results](evidence/results.md), [full run and schedule](evidence/demo.json), [saved Mongo document](evidence/mongo-example.json), [Hindi extraction](evidence/hindi-call.json)
 - [Ten bilingual JSONL examples](data/training.jsonl), checked against the same extraction schema
+- [Two shared LangSmith traces](evidence/traces.json) (successful Hindi confirmation and injected timeout → human review)
 - [Three-minute narrated and captioned demo](evidence/demo.mp4), rendered from the saved run
 - [FAQ and mock prices](data/faq.json)
 
@@ -77,10 +78,14 @@ The batch writes its eight-case acceptance table and checks the final database s
 
 ## Two LangSmith traces
 
-Add `LANGSMITH_API_KEY` privately to the ignored `.env` and set `LANGSMITH_TRACING=true`. Run:
+Add `LANGSMITH_API_KEY` (and `LANGSMITH_ENDPOINT` if using a non-default region such as `https://aws.api.smith.langchain.com` or EU) privately to the ignored `.env`, and set `LANGSMITH_TRACING=true`. Run:
 
 ```powershell
 python -m repair.cli traces
 ```
 
-This creates a fresh mock campaign, runs a Hindi confirmation, injects a model timeout into a second call, checks that it reaches human review, and shares both root traces. It writes the returned URLs to `evidence/traces.json`. The timeout trace deliberately ends with an error after exercising recovery. Only use mock data when sharing. Until this command succeeds with a workspace key, shared trace URLs are pending.
+This creates a fresh mock campaign, runs a Hindi confirmation, injects a model timeout into a second call, checks that it reaches human review, and shares both root traces. It writes the returned URLs to `evidence/traces.json`. The timeout trace deliberately ends with an error after exercising recovery. Only use mock data when sharing.
+
+Recorded shared traces in [evidence/traces.json](evidence/traces.json):
+- Successful (Hindi confirmation): https://aws.smith.langchain.com/public/2fe19b7a-42bd-45cb-be4b-d292d9b67a3a/r
+- Failed (injected timeout → human review): https://aws.smith.langchain.com/public/acd1c3f3-69b9-461a-b239-92fdba5f71a6/r
