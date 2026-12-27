@@ -45,6 +45,10 @@ scenes = [
             "Free text   →   local Qwen   →   validated JSON",
             "Customer question   →   multilingual FAQ retrieval",
             "Unresolved visit   →   saved human-review interrupt",
+            "PostgreSQL tables",
+            "slots(id, technician_id, service_date, time_window)",
+            "reservations(id, visit_id, slot_id, active)",
+            "Unique among active rows: slot_id and visit_id independently",
         ],
         "LangGraph routes each event. The language model extracts facts from Hindi or English. Booking decisions run in Python and are committed in PostgreSQL.",
     ),
@@ -72,7 +76,20 @@ scenes = [
         "The price list has a limit",
         turns(7, 1)
         + [
-            "MongoDB decision: " + dbdoc["decisions"][-1]["action"],
+            'db.call_runs.find({"handoffs.0": {$exists: true}}, {visit: 1, handoffs: 1})',
+            "Saved document (projected fields)",
+            json.dumps(
+                {
+                    "visit": dbdoc["visit"],
+                    "handoffs": [
+                        {
+                            "reason": dbdoc["handoffs"][0]["reason"],
+                            "priority": dbdoc["handoffs"][0]["priority"],
+                        }
+                    ],
+                },
+                ensure_ascii=False,
+            ),
             "Retrieved entries: "
             + ", ".join(
                 e["id"] for e in dbdoc["decisions"][-1]["evidence"] if "id" in e
@@ -88,7 +105,9 @@ scenes = [
     ),
     (
         "Cancellation to waitlist",
-        turns(10) + turns(11) + ["Decision: " + last(11)],
+        turns(10)
+        + turns(11)
+        + (ROOT / "docs/schedule.sql").read_text().strip().splitlines(),
         "A cancellation releases a slot. The earliest waiting customer with compatible availability receives an offer. Only an explicit acceptance creates their reservation.",
     ),
     (
