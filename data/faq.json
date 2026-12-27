@@ -1,0 +1,44 @@
+[
+  {
+    "id": "inspection",
+    "en": "What is the inspection fee?",
+    "hi": "जाँच का शुल्क कितना है?",
+    "answer_en": "The mock inspection fee is ₹250 per visit.",
+    "answer_hi": "जाँच का शुल्क ₹250 प्रति विज़िट है।"
+  },
+  {
+    "id": "payment",
+    "en": "Can I pay by UPI or in cash?",
+    "hi": "क्या मैं यूपीआई या नकद भुगतान कर सकता हूँ?",
+    "answer_en": "You can pay by UPI or cash after the visit.",
+    "answer_hi": "विज़िट के बाद यूपीआई या नकद भुगतान कर सकते हैं।"
+  },
+  {
+    "id": "preparation",
+    "en": "What should I have ready for the visit?",
+    "hi": "विज़िट के लिए क्या तैयार रखूँ?",
+    "answer_en": "Keep the appliance accessible and have its model number ready.",
+    "answer_hi": "उपकरण तक पहुँच और उसका मॉडल नंबर तैयार रखें।"
+  },
+  {
+    "id": "hours",
+    "en": "What are the service windows?",
+    "hi": "सर्विस के समय क्या हैं?",
+    "answer_en": "The windows are 09:00–11:00, 11:00–13:00, 14:00–16:00 and 16:00–18:00.",
+    "answer_hi": "समय 09:00–11:00, 11:00–13:00, 14:00–16:00 और 16:00–18:00 हैं।"
+  },
+  {
+    "id": "reschedule_fee",
+    "en": "What is the rescheduling fee?",
+    "hi": "समय बदलने का शुल्क कितना है?",
+    "answer_en": "Rescheduling a mock visit is free.",
+    "answer_hi": "विज़िट का समय बदलना मुफ़्त है।"
+  },
+  {
+    "id": "identity",
+    "en": "How can I identify the technician?",
+    "hi": "तकनीशियन की पहचान कैसे करूँ?",
+    "answer_en": "Ask the technician to show their service ID.",
+    "answer_hi": "तकनीशियन का सर्विस पहचान पत्र देखें।"
+  }
+]

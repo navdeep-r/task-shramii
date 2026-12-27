@@ -1,0 +1,319 @@
+{
+  "campaign": "repair_e44d8b3c81",
+  "runs": [
+    {
+      "visit": 1,
+      "attempt": "repair_e44d8b3c81-v1-950b0c6c",
+      "history": [
+        {
+          "input": "7",
+          "action": "retry",
+          "reason": "The keypad choice was invalid.",
+          "reply": "I received 7. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+        },
+        {
+          "input": "7",
+          "action": "unclear",
+          "reason": "No valid menu choice after a retry.",
+          "reply": "A team member will review the booking."
+        }
+      ]
+    },
+    {
+      "visit": 2,
+      "attempt": "repair_e44d8b3c81-v2-f2fccdec",
+      "history": [
+        {
+          "input": "/no_answer",
+          "action": "no_answer",
+          "reason": "The customer did not answer.",
+          "reply": "No answer; the reservation is still held."
+        }
+      ]
+    },
+    {
+      "visit": 3,
+      "attempt": "repair_e44d8b3c81-v3-5647e9d0",
+      "history": [
+        {
+          "input": "1",
+          "action": "collect",
+          "reason": "The customer selected confirm.",
+          "reply": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome."
+        },
+        {
+          "input": "Actually, I will not be home",
+          "action": "clarify",
+          "reason": "Availability changed after the original booking.",
+          "reply": "Would you like to cancel or choose another window?"
+        },
+        {
+          "input": "/end",
+          "action": "incomplete",
+          "reason": "The call ended before a clear decision.",
+          "reply": "Call ended; review requested."
+        }
+      ]
+    },
+    {
+      "visit": 4,
+      "attempt": "repair_e44d8b3c81-v4-800bfdea",
+      "history": [
+        {
+          "input": "3",
+          "action": "collect",
+          "reason": "The customer selected reschedule.",
+          "reply": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome."
+        },
+        {
+          "input": "Come sometime after lunch, maybe",
+          "action": "clarify",
+          "reason": "Some visit details are still missing.",
+          "reply": "Please specify problem, landmark, window. Choose an exact window: 14:00–16:00, 16:00–18:00."
+        },
+        {
+          "input": "/end",
+          "action": "incomplete",
+          "reason": "The call ended before a clear decision.",
+          "reply": "Call ended; review requested."
+        }
+      ]
+    },
+    {
+      "visit": 5,
+      "attempt": "repair_e44d8b3c81-v5-3cc9fe56",
+      "history": [
+        {
+          "input": "3",
+          "action": "collect",
+          "reason": "The customer selected reschedule.",
+          "reply": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome."
+        },
+        {
+          "input": "Fridge is leaking near Lotus Gate. Please book 11:00–13:00.",
+          "action": "full",
+          "reason": "All technicians are booked in the requested window.",
+          "reply": "That window is full. Available: 14:00–16:00, 16:00–18:00. Which works for you?"
+        },
+        {
+          "input": "14:00–16:00 please.",
+          "action": "move",
+          "reason": "Customer supplied the visit details and accepted 14:00–16:00.",
+          "reply": "Your visit is confirmed for 14:00–16:00."
+        }
+      ]
+    },
+    {
+      "visit": 6,
+      "attempt": "repair_e44d8b3c81-v6-36893fb6",
+      "history": [
+        {
+          "input": "1",
+          "action": "collect",
+          "reason": "The customer selected confirm.",
+          "reply": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome."
+        },
+        {
+          "input": "There is a burning smell from the appliance.",
+          "action": "urgent",
+          "reason": "The customer reported a possible appliance hazard.",
+          "reply": "I’m passing this to our priority human service team."
+        }
+      ]
+    },
+    {
+      "visit": 7,
+      "attempt": "repair_e44d8b3c81-v7-323d0fa8",
+      "history": [
+        {
+          "input": "1",
+          "action": "collect",
+          "reason": "The customer selected confirm.",
+          "reply": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome."
+        },
+        {
+          "input": "How much will the repair cost?",
+          "action": "unknown",
+          "reason": "The FAQ has no supported answer to the customer’s question.",
+          "reply": "I don’t have that answer. A team member will review your question."
+        }
+      ]
+    },
+    {
+      "visit": 8,
+      "attempt": "repair_e44d8b3c81-v8-b6f6dfd3",
+      "history": [
+        {
+          "input": "Do not call me again",
+          "action": "opt_out",
+          "reason": "The customer withdrew permission for calls.",
+          "reply": "We will stop calling you. Your booking will be reviewed."
+        }
+      ]
+    },
+    {
+      "visit": 9,
+      "attempt": "repair_e44d8b3c81-v9-fc3669fd",
+      "history": [
+        {
+          "input": "1",
+          "action": "collect",
+          "reason": "The customer selected confirm.",
+          "reply": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome."
+        },
+        {
+          "input": "फ्रिज ठंडा नहीं कर रहा। घर शिव मंदिर के पास है। वही समय ठीक है।",
+          "action": "confirm",
+          "reason": "Customer supplied the visit details and accepted 09:00–11:00.",
+          "reply": "Your visit is confirmed for 09:00–11:00."
+        }
+      ]
+    },
+    {
+      "visit": 10,
+      "attempt": "repair_e44d8b3c81-v10-e099ce33",
+      "history": [
+        {
+          "input": "2",
+          "action": "cancel",
+          "reason": "The customer explicitly cancelled.",
+          "reply": "Your visit is cancelled."
+        }
+      ]
+    },
+    {
+      "visit": 11,
+      "attempt": "repair_e44d8b3c81-v11-81b04ffb",
+      "history": [
+        {
+          "input": "1",
+          "action": "allocate",
+          "reason": "The earliest eligible waitlisted customer accepted the offered window.",
+          "reply": "Your offered visit is booked."
+        }
+      ]
+    },
+    {
+      "visit": 13,
+      "attempt": "repair_e44d8b3c81-v13-add7aa81",
+      "history": [
+        {
+          "input": "1",
+          "action": "allocate",
+          "reason": "The earliest eligible waitlisted customer accepted the offered window.",
+          "reply": "Your offered visit is booked."
+        }
+      ]
+    },
+    {
+      "visit": 14,
+      "attempt": "repair_e44d8b3c81-v14-4f9bc204",
+      "history": [
+        {
+          "input": "1",
+          "action": "allocate",
+          "reason": "The earliest eligible waitlisted customer accepted the offered window.",
+          "reply": "Your offered visit is booked."
+        }
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "service_date": "2026-12-28",
+      "technician": "Asha",
+      "time_window": "09:00–11:00",
+      "visit": 1,
+      "customer": "Mock customer 01",
+      "status": "review"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Asha",
+      "time_window": "11:00–13:00",
+      "visit": 2,
+      "customer": "Mock customer 02",
+      "status": "unconfirmed"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Asha",
+      "time_window": "14:00–16:00",
+      "visit": 3,
+      "customer": "Mock customer 03",
+      "status": "review"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Asha",
+      "time_window": "16:00–18:00",
+      "visit": 4,
+      "customer": "Mock customer 04",
+      "status": "review"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Imran",
+      "time_window": "09:00–11:00",
+      "visit": 9,
+      "customer": "Mock customer 09",
+      "status": "confirmed"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Imran",
+      "time_window": "11:00–13:00",
+      "visit": 11,
+      "customer": "Mock customer 11",
+      "status": "confirmed"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Imran",
+      "time_window": "14:00–16:00",
+      "visit": 5,
+      "customer": "Mock customer 05",
+      "status": "confirmed"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Imran",
+      "time_window": "16:00–18:00",
+      "visit": 13,
+      "customer": "Mock customer 13",
+      "status": "confirmed"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Ravi",
+      "time_window": "09:00–11:00",
+      "visit": 14,
+      "customer": "Mock customer 14",
+      "status": "confirmed"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Ravi",
+      "time_window": "11:00–13:00",
+      "visit": 6,
+      "customer": "Mock customer 06",
+      "status": "review"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Ravi",
+      "time_window": "14:00–16:00",
+      "visit": 7,
+      "customer": "Mock customer 07",
+      "status": "review"
+    },
+    {
+      "service_date": "2026-12-28",
+      "technician": "Ravi",
+      "time_window": "16:00–18:00",
+      "visit": 8,
+      "customer": "Mock customer 08",
+      "status": "review"
+    }
+  ]
+}

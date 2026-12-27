@@ -1,0 +1,13 @@
+langgraph==1.1.6
+langgraph-checkpoint-postgres==3.3.0
+langchain-core==1.9.6
+langsmith==0.18.3
+pydantic==2.10.4
+psycopg[binary,pool]==3.3.11
+pymongo==4.20.3
+python-dotenv==1.0.1
+numpy==2.2.4
+onnxruntime==1.28.0
+tokenizers==0.22.2
+huggingface-hub==0.36.0
+pytest==9.0.2

@@ -1,0 +1,58 @@
+{
+  "_id": "repair_e44d8b3c81-v7-323d0fa8",
+  "turns": [
+    {
+      "event": "5e1acd1fa873406b9e4e9589a5b4c362",
+      "input": "1",
+      "reply": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome.",
+      "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "event": "a3092f0ab1b04b1f8a450c8ad4976f80",
+      "input": "How much will the repair cost?",
+      "reply": "I don’t have that answer. A team member will review your question.",
+      "prompt": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome."
+    }
+  ],
+  "visit": 7,
+  "handoffs": [
+    {
+      "event": "a3092f0ab1b04b1f8a450c8ad4976f80",
+      "reason": "The FAQ has no supported answer to the customer’s question.",
+      "priority": "normal"
+    }
+  ],
+  "decisions": [
+    {
+      "event": "5e1acd1fa873406b9e4e9589a5b4c362",
+      "action": "collect",
+      "reason": "The customer selected confirm.",
+      "evidence": []
+    },
+    {
+      "event": "a3092f0ab1b04b1f8a450c8ad4976f80",
+      "action": "unknown",
+      "reason": "The FAQ has no supported answer to the customer’s question.",
+      "evidence": [
+        {
+          "id": "inspection",
+          "similarity": 0.8526
+        },
+        {
+          "id": "reschedule_fee",
+          "similarity": 0.8357
+        }
+      ]
+    }
+  ],
+  "extractions": [
+    {
+      "intent": "question",
+      "window": "14:00–16:00",
+      "problem": null,
+      "landmark": null,
+      "language": "hi",
+      "question": "How much will the repair cost?"
+    }
+  ]
+}

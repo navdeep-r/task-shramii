@@ -1,0 +1,12 @@
+CREATE TABLE customers (id integer PRIMARY KEY, name text NOT NULL, contact_allowed boolean NOT NULL DEFAULT true);
+CREATE TABLE technicians (id integer PRIMARY KEY, name text NOT NULL);
+CREATE TABLE visits (id integer PRIMARY KEY, customer_id integer NOT NULL REFERENCES customers, status text NOT NULL DEFAULT 'booked');
+CREATE TABLE slots (id integer PRIMARY KEY, technician_id integer REFERENCES technicians NOT NULL, service_date date NOT NULL, time_window text NOT NULL, UNIQUE(technician_id,service_date,time_window));
+CREATE TABLE reservations (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, visit_id integer NOT NULL REFERENCES visits, slot_id integer NOT NULL REFERENCES slots, active boolean NOT NULL DEFAULT true);
+CREATE UNIQUE INDEX one_active_slot ON reservations(slot_id) WHERE active;
+CREATE UNIQUE INDEX one_active_visit ON reservations(visit_id) WHERE active;
+CREATE TABLE waitlist (visit_id integer PRIMARY KEY REFERENCES visits, position integer UNIQUE NOT NULL, windows text[] NOT NULL, offered_slot integer REFERENCES slots, state text NOT NULL DEFAULT 'waiting');
+CREATE TABLE call_responses (event_id text PRIMARY KEY, visit_id integer REFERENCES visits, attempt text NOT NULL, raw text NOT NULL, created_at timestamptz DEFAULT now(), outcome jsonb);
+CREATE TABLE handoffs (event_id text PRIMARY KEY REFERENCES call_responses, visit_id integer REFERENCES visits, reason text NOT NULL, priority text NOT NULL, resolution text);
+CREATE TABLE audit_outbox (attempt text PRIMARY KEY, revision integer DEFAULT 0, document jsonb NOT NULL, delivered boolean DEFAULT false);
+CREATE VIEW final_schedule AS SELECT s.service_date,t.name AS technician,s.time_window,v.id AS visit,c.name AS customer,v.status FROM reservations r JOIN slots s ON s.id=r.slot_id JOIN technicians t ON t.id=s.technician_id JOIN visits v ON v.id=r.visit_id JOIN customers c ON c.id=v.customer_id WHERE r.active;

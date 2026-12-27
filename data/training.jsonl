@@ -1,0 +1,10 @@
+{"input":"Fridge leaks. Near Lotus Gate. Same time please.","output":{"intent":"details","language":"en","problem":"Fridge leaks","landmark":"Lotus Gate","window":"same","question":null}}
+{"input":"फ्रिज ठंडा नहीं कर रहा। घर शिव मंदिर के पास है। वही समय ठीक है।","output":{"intent":"details","language":"hi","problem":"फ्रिज ठंडा नहीं कर रहा","landmark":"शिव मंदिर","window":"same","question":null}}
+{"input":"I will not be home.","output":{"intent":"unavailable","language":"en","problem":null,"landmark":null,"window":null,"question":null}}
+{"input":"शायद दोपहर के बाद आइए।","output":{"intent":"details","language":"hi","problem":null,"landmark":null,"window":"vague","question":null}}
+{"input":"Move it to 14:00–16:00.","output":{"intent":"reschedule","language":"en","problem":null,"landmark":null,"window":"14:00–16:00","question":null}}
+{"input":"मशीन से जलने की गंध आ रही है।","output":{"intent":"urgent","language":"hi","problem":"जलने की गंध","landmark":null,"window":null,"question":null}}
+{"input":"What is the inspection fee?","output":{"intent":"question","language":"en","problem":null,"landmark":null,"window":null,"question":"What is the inspection fee?"}}
+{"input":"दोबारा कॉल मत करना।","output":{"intent":"opt_out","language":"hi","problem":null,"landmark":null,"window":null,"question":null}}
+{"input":"Please cancel tomorrow’s repair.","output":{"intent":"cancel","language":"en","problem":null,"landmark":null,"window":null,"question":null}}
+{"input":"घर पीली टंकी के पास है।","output":{"intent":"details","language":"hi","problem":null,"landmark":"पीली टंकी","window":null,"question":null}}

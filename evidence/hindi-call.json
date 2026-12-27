@@ -1,0 +1,43 @@
+{
+  "_id": "repair_e44d8b3c81-v9-fc3669fd",
+  "turns": [
+    {
+      "event": "a034a1eb850e4cfbad016543a023de4b",
+      "input": "1",
+      "reply": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome.",
+      "prompt": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "event": "1a1696813beb4fbb9201246e589ea26f",
+      "input": "फ्रिज ठंडा नहीं कर रहा। घर शिव मंदिर के पास है। वही समय ठीक है।",
+      "reply": "Your visit is confirmed for 09:00–11:00.",
+      "prompt": "What is the appliance problem, nearby landmark and preferred time window? Hindi or English is welcome."
+    }
+  ],
+  "visit": 9,
+  "handoffs": [],
+  "decisions": [
+    {
+      "event": "a034a1eb850e4cfbad016543a023de4b",
+      "action": "collect",
+      "reason": "The customer selected confirm.",
+      "evidence": []
+    },
+    {
+      "event": "1a1696813beb4fbb9201246e589ea26f",
+      "action": "confirm",
+      "reason": "Customer supplied the visit details and accepted 09:00–11:00.",
+      "evidence": []
+    }
+  ],
+  "extractions": [
+    {
+      "intent": "details",
+      "window": "09:00–11:00",
+      "problem": "फ्रिज ठंडा नहीं कर रहा",
+      "landmark": "शिव मंदिर",
+      "language": "hi",
+      "question": null
+    }
+  ]
+}

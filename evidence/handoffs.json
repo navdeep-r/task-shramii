@@ -1,0 +1,62 @@
+[
+  {
+    "visit": 1,
+    "handoffs": [
+      {
+        "event": "b741094da332458ab19b3cc90696ca43",
+        "reason": "No valid menu choice after a retry.",
+        "priority": "normal"
+      }
+    ]
+  },
+  {
+    "visit": 3,
+    "handoffs": [
+      {
+        "event": "7b6a1b5f49834ab7ac8ccc8fdfef62ad",
+        "reason": "The call ended before a clear decision.",
+        "priority": "normal"
+      }
+    ]
+  },
+  {
+    "visit": 4,
+    "handoffs": [
+      {
+        "event": "297efb87a8d746d69aaf35a4cf83ba85",
+        "reason": "The call ended before a clear decision.",
+        "priority": "normal"
+      }
+    ]
+  },
+  {
+    "visit": 6,
+    "handoffs": [
+      {
+        "event": "234aa36aa4ad4632b0ae8ce499f036bd",
+        "reason": "The customer reported a possible appliance hazard.",
+        "priority": "urgent"
+      }
+    ]
+  },
+  {
+    "visit": 7,
+    "handoffs": [
+      {
+        "event": "a3092f0ab1b04b1f8a450c8ad4976f80",
+        "reason": "The FAQ has no supported answer to the customer’s question.",
+        "priority": "normal"
+      }
+    ]
+  },
+  {
+    "visit": 8,
+    "handoffs": [
+      {
+        "event": "0c622b37df164e22971ce87e6e0493bc",
+        "reason": "The customer withdrew permission for calls.",
+        "priority": "normal"
+      }
+    ]
+  }
+]
